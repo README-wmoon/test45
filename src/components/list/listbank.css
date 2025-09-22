@@ -1,0 +1,124 @@
+.bank-wrap {
+    padding: 16px;
+    background: #f7f8fa;
+  }
+  
+  /* 카드 스타일 */
+  .table-card {
+    background: #fff;
+    border: 1px solid #eceff3;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.03);
+  }
+  
+  /* 테이블 */
+  .bank-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 14px;
+  }
+  
+  .bank-table thead th {
+    background: #f5f7fb;
+    color: #444;
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid #e6e9ef;
+    font-weight: 600;
+    position: relative;
+    padding-right: 26px;
+  }
+  
+  /* 테이블 헤더*/
+  .bank-header{
+    background-color: #f5f7fb;
+    color: #444;
+  }
+  .bank-table thead th::after {
+    content: "▾";
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-55%);
+    font-size: 12px;
+    line-height: 1;
+    color: #bfc6d3; /* 회색 */
+    pointer-events: none;
+  }
+  
+  .bank-table tbody td {
+    padding: 14px;
+    border-bottom: 1px solid #f0f2f5;
+    color: #222;
+  }
+  
+  .bank-table tbody tr:hover {
+    background: #fafbff;
+  }
+  
+  /* 컬럼 너비 */
+  .w-idx { width: 90px; }
+  .w-tags { width: 160px; }
+  
+  /* 코드 폰트 */
+  .mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  }
+  
+  /* 태그 칩 */
+  .chip {
+    display: inline-block;
+    padding: 4px 8px;
+    font-size: 12px;
+    border-radius: 999px;
+    background: #eef4ff;
+    color: #3867f4;
+    margin-right: 6px;
+  }
+  
+  /* 테이블 하단 푸터 */
+  .table-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 6px 4px;
+    color: #666;
+  }
+  
+  .result { font-size: 13px; }
+  
+  /* 페이지 당 선택 */
+  .pagesize { display: flex; align-items: center; gap: 8px; }
+  .select-like {
+    min-width: 60px;
+    padding: 6px 10px;
+    border: 1px solid #e1e4ea;
+    border-radius: 6px;
+    background: #fff;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .select-like .caret {
+    font-size: 12px;
+    color: #bfc6d3; /* 회색 */
+  }
+  
+  /* 페이지네이션 */
+  .pagination { display: flex; gap: 8px; }
+  .pagebtn {
+    min-width: 32px; height: 32px;
+    padding: 0 10px;
+    border: 1px solid #e1e4ea;
+    background: #fff;
+    border-radius: 6px;
+    cursor: default;
+  }
+  .pagebtn.active {
+    border-color: #3867f4;
+    color: #3867f4;
+    font-weight: 700;
+  }
+  
